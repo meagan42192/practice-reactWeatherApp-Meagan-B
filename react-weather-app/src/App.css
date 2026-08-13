@@ -1,0 +1,42 @@
+#root {
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f8fb;
+}
+
+.app {
+  text-align: center;
+  padding: 40px;
+}
+
+.city-list {
+  margin-top: 30px;
+}
+
+button {
+  padding: 12px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.forecast {
+  margin-top: 40px;
+}
+
+.weather-details {
+  margin-top: 500px;
+  padding: 40px;
+  background-color: white;
+  border-radius: 10px;
+}
